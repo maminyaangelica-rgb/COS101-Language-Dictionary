@@ -19,4 +19,10 @@ These languages include:
   - Python
 
   # Contributors
-  Contributors are listed in the contributors file below this file and above language dictionary file.
+| S/N | Name | Matric Number | Language |
+|---|---|---|---|
+| 1 | Akugbo Angelica Maminya (leader)| BHU/26/04/05/0032 | Ikwere |
+| 2 | Nnaji Ferdinand | BHU/26/04/09/0091 | Igbo |
+| 3 | Egbeola Tiffany | BHU/26/04/09/0081 | Yoruba |
+| 4 | Olugbenro Eniola Huldah | BHU/26/04/05/0045 | Edo |
+| 5 | Odeh Salome Eje | BHU/26/04/09/0063 | Ufiah |
