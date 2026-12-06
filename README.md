@@ -26,3 +26,7 @@ These languages include:
 | 3 | Egbeola Tiffany | BHU/26/04/09/0081 | Yoruba |
 | 4 | Olugbenro Eniola Huldah | BHU/26/04/05/0045 | Edo |
 | 5 | Odeh Salome Eje | BHU/26/04/09/0063 | Ufiah |
+
+![First Picture](2026120602449.jpg)
+
+![Second Picture](2026120602423.jpg)
